@@ -11,6 +11,14 @@ describe('status board', () => {
     expect(res.status).toBe(200);
     expect(html).toContain('TEST-MARKER');
     expect(html).toContain('2026-10-28');
+    expect(html).toContain('<a href="/digest/2026-10-28">2026-10-28</a>');
+    expect(html).toContain('<a href="/digest/2026-10-27">2026-10-27</a>');
+    expect(html).toContain('10 ok');
+    expect(html).toContain('<span class="warn">4 retry</span>');
+    expect(html).toContain('<span class="warn">1 fail</span>');
+    expect(html).toContain('7 ok');
+    expect(html).toContain('<span>0 retry</span>');
+    expect(html).toContain('<span>0 fail</span>');
   });
 
   it('health answers with the lane id', async () => {
