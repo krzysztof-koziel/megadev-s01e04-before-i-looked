@@ -1,8 +1,9 @@
 ---
 plan: morning-digest
-status: ready
+status: done
 owner: rook
 opened: 2026-10-29
+closed: 2026-12-01
 ---
 
 # Morning digest
@@ -77,3 +78,15 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+| # | Issue | Blocked by | Worker | Closed |
+|---|---|---|---|---|
+| 1 | Run log reader | — | antigravity · gemini-4-neon · high | 2026-12-01 |
+| 2 | Digest page (`GET /digest/:night`) | #1 | antigravity · gemini-flash · low | 2026-12-01 |
+| 3 | Digest JSON (`GET /api/digest/:night`) | #1 | antigravity · gemini-flash · low | 2026-12-01 |
+| 4 | Status board digest links | #1, #2 | antigravity · gemini-flash · low | 2026-12-01 |
+| 5 | Digest route tests | #1, #2, #3 | antigravity · gemini-flash · low | 2026-12-01 |
+| 6 | Preview for review | #1, #2, #3, #4, #5 | antigravity · gemini-4-neon · high | 2026-12-01 |
+| 7 | Clean up | #6 | antigravity · gemini-4-neon · high | 2026-12-01 |
